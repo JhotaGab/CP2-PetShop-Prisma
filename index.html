@@ -1,11 +1,100 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+    <title>PRISMA PetShop</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <link rel="stylesheet" href="./src/css/estilo.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-wrapper">
+            <img src="./src/assets/LogoPrismaPetShop.png" alt="Logo PRISMA PetShop" id="logo">
+            <span class="logo-texto">PRISMA PetShop</span>
+        </div>
+        <div class="nav-direita">
+            <div id="menu-hamburguer"><span></span><span></span><span></span></div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="ativo">Home</a></li>
+                    <li><a href="./src/pages/portifolio.html">Portfólio</a></li>
+                    <li><a href="./src/pages/sobre.html">Sobre</a></li>
+                    <li><a href="./src/pages/contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao <span class="hero-destaque">PRISMA</span> PetShop</h1>
+            <p>O <span class="destaque-amarelo">melhor cuidado</span> para o seu melhor amigo. Serviços de <span class="destaque-amarelo">qualidade</span> com todo amor e carinho.</p>
+            <div class="hero-botoes">
+                <a href="./src/pages/contato.html" class="btn-hero-primary">Agende uma Visita</a>
+                <a href="./src/pages/portifolio.html" class="btn-hero-secondary">Ver Nossos Serviços</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div id="container">
+
+            <section class="features-section">
+                <h2 class="titulo-secao">Por que escolher o PRISMA?</h2>
+                <div class="features-grid">
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-heart fa-2x" style="color: --roxo-principal;"></i>
+                        </div>
+                        <h3>Cuidado com Amor</h3>
+                        <p>Tratamos cada pet com <span class="destaque-amarelo">carinho e dedicação</span>, como se fossem da nossa família.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-award fa-2x" style="color: --roxo-principal;"></i>
+                        </div>
+                        <h3>Profissionais Qualificados</h3>
+                        <p>Equipe <span class="destaque-amarelo">especializada e treinada</span> para oferecer o melhor atendimento.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-clock fa-2x" style="color: --roxo-principal;"></i>
+                        </div>
+                        <h3>Horário Flexível</h3>
+                        <p>Aberto <span class="destaque-amarelo">todos os dias</span> para sua comodidade e do seu pet.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-star fa-2x" style="color: --roxo-principal;"></i>
+                        </div>
+                        <h3>Serviços Premium</h3>
+                        <p><span class="destaque-amarelo">Banho, tosa, consultas veterinárias</span> e muito mais.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <h2>Pronto para cuidar do seu pet?</h2>
+                <p>Entre em contato conosco e agende um horário. Estamos ansiosos para conhecer você e seu pet!</p>
+                <a href="./src/pages/contato.html" class="btn-cta">Fale Conosco</a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="src/js/script.js"></script>
 </body>
 </html>

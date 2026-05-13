@@ -1,11 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+    <title>PRISMA PetShop | Portfólio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <link rel="stylesheet" href="./css/estilo.css">
+
+</head>
+
+
+<body>
+
+    <header>
+        <div class="logo-wrapper">
+            <img src="../assets/LogoPrismaPetShop.png" alt="Logo PRISMA PetShop" id="logo">
+            <span class="logo-texto">PRISMA PetShop</span>
+        </div>
+        <div class="nav-direita">
+            <div id="menu-hamburguer"><span></span><span></span><span></span></div>
+            <nav>
+                <ul>
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="#" class="ativo">Portfólio</a></li>
+                    <li><a href="./sobre.html">Sobre</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <div id="container">
+
+            <section>
+                <h2 class="titulo-secao">Nossos Serviços</h2>
+                <p class="subtitulo-secao">Oferecemos uma gama completa de serviços para garantir a saúde, beleza e bem-estar do seu pet.</p>
+
+                <div class="servicos-grid">
+                    
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-bath"></i>
+                        </div>
+                        <h3>Banho Completo</h3>
+                        <p>Banho com produtos de qualidade, adequados para cada tipo de pelo e pele.</p>
+                        <span class="servico-preco">A partir de R$ 50</span>
+                    </div>
+
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-scissors"></i>
+                        </div>
+                        <h3>Tosa Higiênica e Estética</h3>
+                        <p>Cortes personalizados para deixar seu pet ainda mais bonito e confortável.</p>
+                        <span class="servico-preco">A partir de R$ 60</span>
+                    </div>
+
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-stethoscope"></i>
+                        </div>
+                        <h3>Consultas Veterinárias</h3>
+                        <p>Atendimento veterinário com profissionais experientes e equipamentos modernos.</p>
+                        <span class="servico-preco">A partir de R$ 120</span>
+                    </div>
+
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-hotel"></i>
+                        </div>
+                        <h3>Hotel para Pets</h3>
+                        <p>Hospedagem confortável e segura enquanto você viaja ou precisa se ausentar.</p>
+                        <span class="servico-preco">Diária R$ 80</span>
+                    </div>
+
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <h3>Pet Shop</h3>
+                        <p>Rações premium, petiscos, brinquedos e acessórios para o seu pet.</p>
+                        <span class="servico-preco">Consulte</span>
+                    </div>
+
+                    <div class="servico-card">
+                        <div class="servico-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Adestramento</h3>
+                        <p>Treinamento comportamental com técnicas de reforço positivo.</p>
+                        <span class="servico-preco">Pacotes a partir de R$ 300</span>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="precos-section">
+                <h2 class="titulo-secao">Pacotes <span class="destaque-amarelo">Especiais</span></h2>
+                <p class="subtitulo-secao">Confira nossos pacotes promocionais que combinam diversos serviços com descontos especiais!</p>
+
+                <div class="precos-grid">
+                    <div class="plano-card">
+                        <div class="plano-header">
+                            <h3>Pacote Básico</h3>
+                            <p>Banho + Tosa Higiênica</p>
+                        </div>
+                        <div class="plano-preco">
+                            <span class="preco-valor">95</span>
+                        </div>
+                    </div>
+
+                    <div class="plano-card plano-destaque">
+                        <div class="plano-popular">Mais Popular</div>
+                        <div class="plano-header">
+                            <h3>Pacote Completo</h3>
+                            <p>Banho + Tosa + Hidratação</p>
+                        </div>
+                        <div class="plano-preco">
+                            <span class="preco-valor">140</span>
+                        </div>
+                    </div>
+
+                    <div class="plano-card">
+                        <div class="plano-header">
+                            <h3>Pacote Premium</h3>
+                            <p>Banho + Tosa + Spa + Escovação</p>
+                        </div>
+                        <div class="plano-preco">
+                            <span class="preco-valor">180</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="../js/script.js"></script>
 </body>
 </html>
