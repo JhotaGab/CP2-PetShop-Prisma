@@ -1,0 +1,221 @@
+
+/* HEADER */
+header {
+    background: var(--bg-card);
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header #logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-texto {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--texto-escuro);
+}
+
+.nav-direita {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--texto-medio);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+header nav ul li a:hover,
+header nav ul li a.ativo {
+    color: var(--roxo-principal);
+}
+
+/* FOOTER */
+footer {
+    background: var(--bg-card);
+    border-top: 1px solid var(--borda);
+    padding: 50px 8% 28px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-coluna h4 {
+    color: var(--texto-escuro);
+    font-size: 1rem;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+.footer-coluna.center { text-align: center; }
+.footer-coluna.right { text-align: right; }
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.footer-logo img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+
+.footer-logo span {
+    font-weight: bold;
+    color: var(--texto-escuro);
+    font-size: 1.05rem;
+}
+
+.footer-coluna p {
+    color: var(--texto-claro);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.footer-coluna ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer-coluna ul li a {
+    color: var(--texto-claro);
+    text-decoration: none;
+    font-size: 0.88rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+}
+
+.footer-coluna ul li a:hover {
+    color: var(--roxo-principal);
+}
+
+.footer-redes {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.footer-redes a {
+    width: 38px;
+    height: 38px;
+    background: var(--roxo-suave);
+    color: var(--roxo-principal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.footer-redes a:hover {
+    background: var(--roxo-principal);
+    color: white;
+}
+
+.footer-copy {
+    text-align: center;
+    color: var(--texto-claro);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--borda);
+    padding-top: 22px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* MENU HAMBURGUER */
+#menu-hamburguer {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#menu-hamburguer span {
+    width: 26px;
+    height: 3px;
+    background: var(--texto-escuro);
+    border-radius: 2px;
+}
+
+/* Responsivo Layout */
+@media (max-width: 900px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-coluna.center, .footer-coluna.right {
+        text-align: center;
+    }
+    .footer-redes, .footer-logo {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 640px) {
+    #menu-hamburguer {
+        display: flex;
+    }
+    .nav-direita nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-card);
+        border-bottom: 1px solid var(--borda);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s;
+    }
+    .nav-direita nav.active {
+        max-height: 400px;
+    }
+    .nav-direita nav ul {
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+    }
+}
