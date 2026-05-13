@@ -1,0 +1,139 @@
+/* SERVIÇOS */
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+.servico-card {
+    background: var(--bg-card);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.servico-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.12);
+}
+
+.servico-icon {
+    width: 52px;
+    height: 52px;
+    background: var(--roxo-principal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    color: white;
+    font-size: 1.4rem;
+}
+
+.servico-card h3 {
+    color: var(--texto-escuro);
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.servico-card p {
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.servico-preco {
+    display: inline-block;
+    background: var(--amarelo-claro);
+    color: #b45309;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* PACOTES (roxo) */
+.precos-section {
+    margin-top: 60px;
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+    padding: 55px 40px;
+    border-radius: 16px;
+    color: white;
+}
+
+.precos-section .titulo-secao { color: white; }
+.precos-section .titulo-secao .destaque-amarelo { color: var(--amarelo); }
+.precos-section .subtitulo-secao { color: #e9d5ff; }
+
+.precos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.plano-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    padding: 28px 24px;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+.plano-card:hover {
+    transform: translateY(-5px);
+}
+
+.plano-card.plano-destaque {
+    border: 2px solid var(--amarelo);
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.plano-popular {
+    position: absolute;
+    top: -12px;
+    left: 24px;
+    background: var(--amarelo);
+    color: var(--texto-escuro);
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
+
+.plano-header { margin-bottom: 16px; }
+.plano-header h3 {
+    color: white;
+    margin-bottom: 6px;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+.plano-header p {
+    color: #e9d5ff;
+    font-size: 0.85rem;
+}
+
+.plano-icon, .preco-moeda, .preco-periodo, .btn-plano {
+    display: none;
+}
+
+.plano-preco, .preco-valor {
+    font-size: 1.5rem;
+    color: var(--amarelo);
+    font-weight: bold;
+}
+.preco-valor::before { content: "R$ "; }
+
+/* Responsivo Portfólio */
+@media (max-width: 900px) {
+    .servicos-grid, .precos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+    .servicos-grid, .precos-grid { grid-template-columns: 1fr; }
+}
