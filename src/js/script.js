@@ -10,3 +10,25 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+
+// === DETECTAR CAMINHO PARA LINKS ===
+function obterCaminhoBase() {
+    const path = window.location.pathname;
+
+    if (path.includes('/src/pages/')) {
+        return {
+            home: '../../index.html',
+            portifolio: './portifolio.html',
+            sobre: './sobre.html',
+            contato: './contato.html',
+            logo: '../assets/LogoPrismaPetShop.png'
+        };
+    }
+    return {
+        home: './index.html',
+        portifolio: './src/pages/portifolio.html',
+        sobre: './src/pages/sobre.html',
+        contato: './src/pages/contato.html',
+        logo: './src/assets/LogoPrismaPetShop.png'
+    };
+}
