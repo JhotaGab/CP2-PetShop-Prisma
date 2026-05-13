@@ -87,3 +87,131 @@ function criarFooter() {
 }
 
 document.addEventListener('DOMContentLoaded', criarFooter);
+
+
+let carrinho = JSON.parse(localStorage.getItem('prismaCarrinho')) || [];
+
+function criarInterfaceCarrinho() {
+    const sidebarHTML = `
+        <div id="overlay-carrinho"></div>
+        <div id="sidebar-carrinho">
+            <div class="carrinho-header">
+                <h2>Seu Carrinho</h2>
+                <button id="btn-fechar-carrinho"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="carrinho-itens" id="lista-carrinho">
+                </div>
+            <div class="carrinho-footer">
+                <div class="carrinho-total">
+                    <span>Total:</span>
+                    <span id="carrinho-total-valor">R$ 0,00</span>
+                </div>
+                <button class="btn-finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+            </div>
+        </div>
+    `;
+    
+    document.body.insertAdjacentHTML('beforeend', sidebarHTML);
+
+    const btnAbrir = document.getElementById('btn-abrir-carrinho');
+    const btnFechar = document.getElementById('btn-fechar-carrinho');
+    const overlay = document.getElementById('overlay-carrinho');
+    const sidebar = document.getElementById('sidebar-carrinho');
+
+    if(btnAbrir) {
+        btnAbrir.addEventListener('click', (e) => {
+            e.preventDefault();
+            sidebar.classList.add('aberto');
+            overlay.classList.add('aberto');
+        });
+    }
+
+    const fecharCarrinho = () => {
+        sidebar.classList.remove('aberto');
+        overlay.classList.remove('aberto');
+    };
+
+    btnFechar.addEventListener('click', fecharCarrinho);
+    overlay.addEventListener('click', fecharCarrinho);
+
+
+    atualizarCarrinhoVisual();
+}
+function adicionarAoCarrinho(id, nome, preco) {
+
+    const itemExistente = carrinho.find(item => item.id === id);
+    
+    if (itemExistente) {
+        itemExistente.quantidade += 1;
+    } else {
+        carrinho.push({ id, nome, preco, quantidade: 1 });
+    }
+
+    salvarEAtualizar();
+    
+    document.getElementById('sidebar-carrinho').classList.add('aberto');
+    document.getElementById('overlay-carrinho').classList.add('aberto');
+}
+
+function removerDoCarrinho(id) {
+    carrinho = carrinho.filter(item => item.id !== id);
+    salvarEAtualizar();
+}
+
+
+function salvarEAtualizar() {
+    localStorage.setItem('prismaCarrinho', JSON.stringify(carrinho));
+    atualizarCarrinhoVisual();
+}
+
+
+function atualizarCarrinhoVisual() {
+    const lista = document.getElementById('lista-carrinho');
+    const contador = document.getElementById('carrinho-contador');
+    const totalValor = document.getElementById('carrinho-total-valor');
+
+    if (!lista) return; 
+    lista.innerHTML = '';
+    
+    let total = 0;
+    let qtdTotal = 0;
+
+    if (carrinho.length === 0) {
+        lista.innerHTML = '<p style="text-align:center; color:gray; margin-top: 20px;">Seu carrinho está vazio 🐶</p>';
+    } else {
+        carrinho.forEach(item => {
+            total += item.preco * item.quantidade;
+            qtdTotal += item.quantidade;
+
+            lista.innerHTML += `
+                <div class="carrinho-item">
+                    <div class="carrinho-item-info">
+                        <h4>${item.nome} (x${item.quantidade})</h4>
+                        <p>R$ ${(item.preco * item.quantidade).toFixed(2).replace('.', ',')}</p>
+                    </div>
+                    <button class="btn-remover-item" onclick="removerDoCarrinho('${item.id}')">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </div>
+            `;
+        });
+    }
+
+    if(contador) contador.innerText = qtdTotal;
+    totalValor.innerText = `R$ ${total.toFixed(2).replace('.', ',')}`;
+}
+
+function finalizarCompra() {
+    if (carrinho.length === 0) {
+        alert("Seu carrinho está vazio!");
+        return;
+    }
+
+    alert("Redirecionando para o pagamento do PRISMA PetShop...");
+    carrinho = []; 
+    salvarEAtualizar();
+    document.getElementById('sidebar-carrinho').classList.remove('aberto');
+    document.getElementById('overlay-carrinho').classList.remove('aberto');
+}
+
+document.addEventListener('DOMContentLoaded', criarInterfaceCarrinho);

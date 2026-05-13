@@ -137,3 +137,34 @@
 @media (max-width: 640px) {
     .servicos-grid, .precos-grid { grid-template-columns: 1fr; }
 }
+
+
+.btn-add-carrinho {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: var(--roxo-suave);
+    color: var(--roxo-principal);
+    border: 1px solid var(--roxo-claro);
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-add-carrinho:hover {
+    background: var(--roxo-principal);
+    color: white;
+}
+
+.plano-card .btn-add-carrinho {
+    display: block; 
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border-color: rgba(255,255,255,0.3);
+}
+.plano-card .btn-add-carrinho:hover {
+    background: var(--amarelo);
+    color: var(--texto-escuro);
+    border-color: var(--amarelo);
+}

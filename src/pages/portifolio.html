@@ -28,6 +28,13 @@
                     <li><a href="#" class="ativo">Portfólio</a></li>
                     <li><a href="./sobre.html">Sobre</a></li>
                     <li><a href="./contato.html">Contato</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                            <li>
+                                <a href="#" id="btn-abrir-carrinho" class="carrinho-icone">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span id="carrinho-contador">0</span>
+                                </a>
+                            </li>
                 </ul>
             </nav>
 
@@ -50,6 +57,9 @@
                         <h3>Banho Completo</h3>
                         <p>Banho com produtos de qualidade, adequados para cada tipo de pelo e pele.</p>
                         <span class="servico-preco">A partir de R$ 50</span>
+                        <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('srv1', 'Banho Completo', 50.00)">
+                        Adicionar <i class="fa-solid fa-plus"></i>
+                        </button>
                     </div>
 
                     <div class="servico-card">
@@ -59,6 +69,9 @@
                         <h3>Tosa Higiênica e Estética</h3>
                         <p>Cortes personalizados para deixar seu pet ainda mais bonito e confortável.</p>
                         <span class="servico-preco">A partir de R$ 60</span>
+                        <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('srv2', 'Tosa Higiênica e Estética', 60.00)">
+                            Adicionar <i class="fa-solid fa-plus"></i>
+                        </button>
                     </div>
 
                     <div class="servico-card">
@@ -68,6 +81,9 @@
                         <h3>Consultas Veterinárias</h3>
                         <p>Atendimento veterinário com profissionais experientes e equipamentos modernos.</p>
                         <span class="servico-preco">A partir de R$ 120</span>
+                        <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('srv3', 'Consultas Veterinárias', 120.00)">
+                            Adicionar <i class="fa-solid fa-plus"></i>
+                        </button>
                     </div>
 
                     <div class="servico-card">
@@ -77,6 +93,9 @@
                         <h3>Hotel para Pets</h3>
                         <p>Hospedagem confortável e segura enquanto você viaja ou precisa se ausentar.</p>
                         <span class="servico-preco">Diária R$ 80</span>
+                        <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('srv4', 'Hotel para Pets', 80.00)">
+                            Adicionar <i class="fa-solid fa-plus"></i>
+                        </button>
                     </div>
 
                     <div class="servico-card">
@@ -112,6 +131,9 @@
                         </div>
                         <div class="plano-preco">
                             <span class="preco-valor">95</span>
+                                <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('pct1', 'Pacote Básico', 95.00)">
+                                Adicionar <i class="fa-solid fa-plus"></i>
+                                </button>
                         </div>
                     </div>
 
@@ -123,6 +145,9 @@
                         </div>
                         <div class="plano-preco">
                             <span class="preco-valor">140</span>
+                            <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('pct2', 'Pacote Completo', 140.00)">
+                                Adicionar <i class="fa-solid fa-plus"></i>
+                            </button>
                         </div>
                     </div>
 
@@ -133,6 +158,9 @@
                         </div>
                         <div class="plano-preco">
                             <span class="preco-valor">180</span>
+                            <button class="btn-add-carrinho" onclick="adicionarAoCarrinho('pct3', 'Pacote Premium', 180.00)">
+                                Adicionar <i class="fa-solid fa-plus"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
