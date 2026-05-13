@@ -1,0 +1,136 @@
+/* HERO SOBRE */
+#hero-sobre {
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 50%, #5b21b6 100%);
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+
+#hero-sobre h1 {
+    font-size: 2.6rem;
+    color: white;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+#hero-sobre h1 .destaque-amarelo { color: var(--amarelo); }
+
+#hero-sobre p {
+    font-size: 1rem;
+    color: #e9d5ff;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* STATS */
+.stats-section {
+    background: var(--bg-card);
+    padding: 55px 8%;
+    border-bottom: 1px solid var(--borda);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 10px;
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    background: var(--roxo-suave);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    color: var(--roxo-principal);
+    font-size: 1.5rem;
+}
+
+.stat-numero {
+    font-size: 2.4rem;
+    color: var(--roxo-principal);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--texto-claro);
+}
+
+/* SOBRE E VALORES */
+.sobre-section { margin-bottom: 60px; }
+
+.sobre-texto {
+    max-width: 850px;
+    margin: 30px auto 0;
+}
+
+.sobre-texto p {
+    color: var(--texto-medio);
+    font-size: 0.98rem;
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+
+.valores-section { margin-bottom: 20px; }
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 35px;
+}
+
+.valor-card-novo {
+    background: var(--bg-card);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.valor-card-novo:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.12);
+}
+
+.valor-icon {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.valor-card-novo h3 {
+    color: var(--texto-escuro);
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.valor-card-novo p {
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Responsivo Sobre */
+@media (max-width: 900px) {
+    .valores-grid, .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    #hero-sobre h1 { font-size: 2rem; }
+}
+
+@media (max-width: 640px) {
+    .valores-grid, .stats-grid { grid-template-columns: 1fr; }
+}
